@@ -16,7 +16,5 @@ Open index.html in any browser.
 This project is used for learning Git workflows, especially how merge conflicts arise and how to resolve them.
 
 ## Assignment Details
-
-**Student:** Jasleen Kaur
 **Course:** Cloud and DevOps
 **Objective:** To demonstrate version control proficiency using Git and GitHub.
